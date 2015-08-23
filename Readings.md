@@ -1,48 +1,10 @@
+### Week 2
+<a name="Chun2011"></a>(Chun et al, 2011) Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011). [A taxonomy of external and internal attention](LINK TO PAPER). Annual review of psychology, 62, 73-101.
 
-1
+<a name="Healey2012"></a>(Healey and Enns 2012) Healey, C. G., & Enns, J. T. (2012). [Attention and visual memory in visualization and computer graphics](LINK TO PAPER). Visualization and Computer Graphics, IEEE Transactions on, 18(7), 1170-1188.
 
-2
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-0
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-0
-
-1
-
-2
-
-3
+### Week 3
 
 
 
-|2|<a name="hollan92"></a>Jim Hollan and Scott Stornetta. 1992. [Beyond being there](https://www.cs.colorado.edu/~palen/courses/5919/CourseReadings/Beyond%20being%20there-hollan.pdf). In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '92).|
+### Week 4
