@@ -1,11 +1,12 @@
 ### Week 2
-<a name="Chun2011"></a>(Chun et al, 2011) Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011). [A taxonomy of external and internal attention](LINK TO PAPER). Annual review of psychology, 62, 73-101.
+<a name="Chun2011"></a>(Chun et al, 2011) Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011). [A taxonomy of external and internal attention](https://confluence.cornell.edu/download/attachments/327614570/2%20A%20Taxonomy%20of%20External%20and%20Internal%20Attention.pdf). Annual review of psychology, 62, 73-101.
 
-<a name="Healey2012"></a>(Healey and Enns 2012) Healey, C. G., & Enns, J. T. (2012). [Attention and visual memory in visualization and computer graphics](LINK TO PAPER). Visualization and Computer Graphics, IEEE Transactions on, 18(7), 1170-1188.
+<a name="Healey2012"></a>(Healey and Enns 2012) Healey, C. G., & Enns, J. T. (2012). [Attention and visual memory in visualization and computer graphics](https://confluence.cornell.edu/download/attachments/327614570/2%20healey%20tvcg.12a.pdf). Visualization and Computer Graphics, IEEE Transactions on, 18(7), 1170-1188.
 
 ### Week 3
-Kahneman, [Thinking Fast and Slow](). Chapters 1-3 (pp 20–49)
-Evans, J. S. B. (2008). [Dual-processing accounts of reasoning, judgment, and social cognition](). Annu. Rev. Psychol., 59, 255-278.
+<a name="Kahneman2011"></a>(Kahneman 2011) Kahneman, D. (2011). [Thinking, fast and slow](https://confluence.cornell.edu/download/attachments/327614570/3%20Thinking%2C%20Fast%20and%20Slow.pdf). Macmillan. Chapters 1-3 (pp 20–49)
+
+<a name="Evans2008"></a>(Evans 2008) Evans, J. S. B. (2008). [Dual-processing accounts of reasoning, judgment, and social cognition](https://confluence.cornell.edu/download/attachments/327614570/3%20Evans%20dual%20process%20.pdf). Annu. Rev. Psychol., 59, 255-278.
 
 ### Week 4
 Shohamy and Daw, in press: [Habits and Reinforcement Learning]()
