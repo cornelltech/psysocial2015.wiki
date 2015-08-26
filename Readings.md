@@ -38,6 +38,7 @@
 AND
 
 <a name="John2008"></a>(John et al, 2008) John, O. P., Naumann, L. P., & Soto, C. J. (2008). [Paradigm shift to the integrative big five trait taxonomy](https://confluence.cornell.edu/download/attachments/327614570/8%20bigfive_John.pdf). Handbook of personality: Theory and research, 3, 114-158 (read pages 1-17, i.e. 114-130)
+
 (the former two papers count as one reading)
 
 
