@@ -60,7 +60,7 @@ AND
 ### Week 12
 TBD
 
-#### Week 13
+### Week 13
 
 ### Week 14
 <a name="Gillespie2004"></a>(Gillespie 2004) Gillespie, T. (2014). [The Relevance of Algorithms](https://confluence.cornell.edu/download/attachments/327614570/14%20Gillespie%20-%20The%20Relevance%20of%20Algorithms.pdf). In Media technologies: Essays on communication, materiality, and society.
