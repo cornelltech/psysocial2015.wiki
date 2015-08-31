@@ -1,5 +1,5 @@
 ### Week 2
-<a name="Chun2011"></a>(Chun et al, 2011) Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011). [A taxonomy of external and internal attention](https://confluence.cornell.edu/download/attachments/327614570/2%20A%20Taxonomy%20of%20External%20and%20Internal%20Attention.pdf). Annual review of psychology, 62, 73-101.
+<a name="Chun2011"></a>(Chun et al, 2011) Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011). [A taxonomy of external and internal attention](https://confluence.cornell.edu/download/attachments/327614570/2%20A%20Taxonomy%20of%20External%20and%20Internal%20Attention.pdf). Annual review of psychology, 62, 73-101. Read pages 1-6 and skim pages 6-14 (i.e. read 73-78, skim 78-86).
 
 <a name="Healey2012"></a>(Healey & Enns 2012) Healey, C. G., & Enns, J. T. (2012). [Attention and visual memory in visualization and computer graphics](https://confluence.cornell.edu/download/attachments/327614570/2%20healey%20tvcg.12a.pdf). Visualization and Computer Graphics, IEEE Transactions on, 18(7), 1170-1188.
 
