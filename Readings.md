@@ -33,13 +33,12 @@
 ### Week 8
 <a name="Gonzales2008"></a>(Gonzales & Hancock 2008) Gonzales, A. L., & Hancock, J. T. (2008). [Identity shift in computer-mediated environments](https://confluence.cornell.edu/download/attachments/327614570/8%20Gonzales%20hancock%20Identity-shift-in-computer-mediated-environments.pdf). Media Psychology, 11(2), 167-185.
 
-<a name="Back2010"></a>(Back et al, 2010) Back, M. D., Stopfer, J. M., Vazire, S., Gaddis, S., Schmukle, S. C., Egloff, B., & Gosling, S. D. (2010). [Facebook profiles reflect actual personality, not self-idealization](https://confluence.cornell.edu/download/attachments/327614570/8%20use%20of%20big%20five%20on%20Facebook%20Gosling.pdf). Psychological science.
+**(the following two papers count as one reading)**
+<a name="Ross2009"></a>Ross, C., Orr, E. S., Sisic, M., Arseneault, J. M., Simmering, M. G., & Orr, R. R. (2009). [Personality and motivations associated with Facebook use](). Computers in human behavior, 25(2), 578-586.
 
 AND
 
-<a name="John2008"></a>(John et al, 2008) John, O. P., Naumann, L. P., & Soto, C. J. (2008). [Paradigm shift to the integrative big five trait taxonomy](https://confluence.cornell.edu/download/attachments/327614570/8%20bigfive_John.pdf). Handbook of personality: Theory and research, 3, 114-158 (read pages 1-17, i.e. 114-130)
-
-(the former two papers count as one reading)
+<a name="Back2010"></a>(Back et al, 2010) Back, M. D., Stopfer, J. M., Vazire, S., Gaddis, S., Schmukle, S. C., Egloff, B., & Gosling, S. D. (2010). [Facebook profiles reflect actual personality, not self-idealization](https://confluence.cornell.edu/download/attachments/327614570/8%20use%20of%20big%20five%20on%20Facebook%20Gosling.pdf). Psychological science.
 
 
 ### Week 9
