@@ -28,7 +28,8 @@
 <a name="Gonzales2008"></a>(Gonzales & Hancock 2008) Gonzales, A. L., & Hancock, J. T. (2008). [Identity shift in computer-mediated environments](https://confluence.cornell.edu/download/attachments/327614570/8%20Gonzales%20hancock%20Identity-shift-in-computer-mediated-environments.pdf). Media Psychology, 11(2), 167-185.
 
 **(the following two papers count as one reading)**
-<a name="Ross2009"></a>Ross, C., Orr, E. S., Sisic, M., Arseneault, J. M., Simmering, M. G., & Orr, R. R. (2009). [Personality and motivations associated with Facebook use](https://confluence.cornell.edu/download/attachments/327614570/7%20prev%208%20Ross%20personality%20traits%20facebook%20use.pdf). Computers in human behavior, 25(2), 578-586.
+
+<a name="Ross2009"></a>(Ross et al, 2009) Ross, C., Orr, E. S., Sisic, M., Arseneault, J. M., Simmering, M. G., & Orr, R. R. (2009). [Personality and motivations associated with Facebook use](https://confluence.cornell.edu/download/attachments/327614570/7%20prev%208%20Ross%20personality%20traits%20facebook%20use.pdf). Computers in human behavior, 25(2), 578-586.
 
 AND
 
