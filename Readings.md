@@ -24,13 +24,7 @@
 
 <a name="Foog2002"></a>(Fogg 2002) Fogg, B. J. (2002). [Persuasive technology: using computers to change what we think and do](https://confluence.cornell.edu/download/attachments/327614570/6%20bj_fogg%20Persuasive%20technology%20-%20using%20computers%20to%20change%20what%20we%20think%20and%20do%20-%20Ubiquity%202002.pdf). Ubiquity, 2002 (December), 5.
 
-
 ### Week 7
-<a name="Walther2011"></a>(Walther 2011) Walther, J. B. (2011). [Theories of computer-mediated communication and interpersonal relations](https://confluence.cornell.edu/download/attachments/327614570/7%20walther%202011.pdf). The handbook of interpersonal communication, 4, 443-479.
-
-<a name="Tausczik2010"></a>(Tausczik & Pennebaker 2010) Tausczik, Y. R., & Pennebaker, J. W. (2010). [The psychological meaning of words: LIWC and computerized text analysis methods](https://confluence.cornell.edu/download/attachments/327614570/7%20Tausczik%26Pennebaker2010.pdf). Journal of language and social psychology, 29(1), 24-54.
-
-### Week 8
 <a name="Gonzales2008"></a>(Gonzales & Hancock 2008) Gonzales, A. L., & Hancock, J. T. (2008). [Identity shift in computer-mediated environments](https://confluence.cornell.edu/download/attachments/327614570/8%20Gonzales%20hancock%20Identity-shift-in-computer-mediated-environments.pdf). Media Psychology, 11(2), 167-185.
 
 **(the following two papers count as one reading)**
@@ -40,6 +34,10 @@ AND
 
 <a name="Back2010"></a>(Back et al, 2010) Back, M. D., Stopfer, J. M., Vazire, S., Gaddis, S., Schmukle, S. C., Egloff, B., & Gosling, S. D. (2010). [Facebook profiles reflect actual personality, not self-idealization](https://confluence.cornell.edu/download/attachments/327614570/8%20use%20of%20big%20five%20on%20Facebook%20Gosling.pdf). Psychological science.
 
+### Week 8
+<a name="Walther2011"></a>(Walther 2011) Walther, J. B. (2011). [Theories of computer-mediated communication and interpersonal relations](https://confluence.cornell.edu/download/attachments/327614570/7%20walther%202011.pdf). The handbook of interpersonal communication, 4, 443-479.
+
+<a name="Tausczik2010"></a>(Tausczik & Pennebaker 2010) Tausczik, Y. R., & Pennebaker, J. W. (2010). [The psychological meaning of words: LIWC and computerized text analysis methods](https://confluence.cornell.edu/download/attachments/327614570/7%20Tausczik%26Pennebaker2010.pdf). Journal of language and social psychology, 29(1), 24-54.
 
 ### Week 9
 <a name="Tajfel1971"></a>(Tajfel et al, 1971) Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C. (1971). [Social categorization and intergroup behaviour](https://confluence.cornell.edu/download/attachments/327614570/9%20Tajfel%201971%20MGP%20Social%20categorization%20and%20intergroup%20behaviour.pdf). European Journal of Social Psychology, 1(2), 149-178.
