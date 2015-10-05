@@ -72,7 +72,7 @@ The presentation should last 10 minutes and include a summary of the writeup, to
 * Oct 20th: Deadline to receive help/advice on paper/experiment selection 
 * Oct 25th: Submit the plan 
 * Nov 4th (suggested): Deadline to finish implementation/special setup if needed
-* Nov 11th (suggested): Deadline to finish data collection / experiment execution
+* Nov 11th (suggested): Deadline to finish data collection (experiment execution)
 * Nov 18th: submit final report, present.
 
 ## Additional information
