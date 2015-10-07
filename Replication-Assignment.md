@@ -20,7 +20,7 @@ Short explanation for why your group picked this paper
 
 Transforming the experiment to a new Connective Media environment (mobile device; social network site; internet of things; etc.) will count for extra credit (see more below). 
 
-Submit the plan by email to Xiao at xiao@jacobs.cornell.edu in email attachment, .docx or .pdf format, including team member names and email addresses in the document. 
+Submit the plan by email to Xiao at xiao@jacobs.cornell.edu in email attachment, in .docx or .pdf format, including team member names and email addresses in the document. 
 
 Please start the document name and email title with [Replication-Plan].
 
@@ -53,7 +53,9 @@ There does not need to be any theory or literature review in this document. It i
 
 Note: A robust statistical data analysis is not required. Descriptive statistics are enough, and don’t worry about p-values and statistical significance. However, you should include graphs (e.g. histograms, scatter plots) and descriptive statistics that indicate whether your experiment produced the hypothesized results or not. 
 
-Submit the write up by email to Xiao at xiao@jacobs.cornell.edu as email attachment, in .docx or .pdf format, including team member names and email addresses in the document. Please start the document name and email title with [Replication-Report].
+Submit the write up by email to Xiao at xiao@jacobs.cornell.edu as email attachment, in .docx or .pdf format, including team member names and email addresses in the document.
+
+Please start the document name and email title with [Replication-Report].
 
 ### 5) Present (November 18)
 
