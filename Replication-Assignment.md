@@ -20,7 +20,9 @@ Short explanation for why your group picked this paper
 
 Transforming the experiment to a new Connective Media environment (mobile device; social network site; internet of things; etc.) will count for extra credit (see more below). 
 
-Submit the plan by email to Xiao at xiao@jacobs.cornell.edu in email attachment,.docx or .pdf format, including team member names and email addresses in the document. Please start the document name and email title with [Replication-Plan].
+Submit the plan by email to Xiao at xiao@jacobs.cornell.edu in email attachment, .docx or .pdf format, including team member names and email addresses in the document. 
+
+Please start the document name and email title with [Replication-Plan].
 
 ### 3) Reproduce the experiment
 
