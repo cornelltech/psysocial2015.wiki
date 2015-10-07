@@ -1,5 +1,4 @@
 
-# Replication and extension project
 In this project, you will work in self-forming groups of 2 or 3 to reproduce and extend a published research article. The primary goals of this project are to 1) provide you with hands-on understanding on how behavioral and social science experiments are performed; 2) show you, in a way that no homework assignment can, the complexity and joy of doing real experimental work; 3) provide a new understanding on how key social or behavioral theories and findings are relevant to modern Connective Media environments. 
 
 The steps to the project are:
