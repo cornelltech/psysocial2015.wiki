@@ -71,6 +71,8 @@ The presentation should last 10 minutes and include a summary of the writeup, to
 
 ### Summary of Important Deadlines: 
 
+All deadlines are by end of day 24:00.
+
 * Oct 7th: Form a group
 * Oct 20th: Deadline to receive help/advice on paper/experiment selection 
 * Oct 25th: Submit the plan 
