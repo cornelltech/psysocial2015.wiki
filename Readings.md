@@ -56,7 +56,9 @@ AND
 <a name="Onnela2007"></a>(Onnela et al, 2007) Onnela, J. P., Saramäki, J., Hyvönen, J., Szabó, G., Lazer, D., Kaski, K., Kertész, J., & Barabási, A. L. (2007). [Structure and tie strengths in mobile communication networks](https://confluence.cornell.edu/download/attachments/327614570/11%20PNAS-2007-Onnela-7332-6.pdf). Proceedings of the National Academy of Sciences, 104(18), 7332-7336.
 
 ### Week 12
-TBD
+<a name="Cook2005"></a>(Cook et al, 2005) Cook, K. S., Yamagishi, T., Cheshire, C., Cooper, R., Matsuda, M., & Mashima, R. (2005). Trust building via risk taking: A cross-societal experiment. Social Psychology Quarterly, 68(2), 121-142.
+
+<a name="Norcie2013"></a>(Norcie et al, 2013) Norcie, G., De Cristofaro, E., & Bellotti, V. (2013). Bootstrapping trust in online dating: Social verification of online dating profiles. In Financial Cryptography and Data Security (pp. 149-163). Springer Berlin Heidelberg.
 
 ### Week 13
 
