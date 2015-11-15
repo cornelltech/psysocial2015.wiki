@@ -41,7 +41,7 @@ Follow the steps described in the experiment to reproduce the study as carefully
 You could somehow extend, change or improve the paper you are reproducing to show that it applies in connective media settings. Run the experiment in new settings (e.g. online, on new devices or systems). For example, to follow BJ Fogg: are people polite to a **mobile device**? 
 
 
-### 4) Write it up: Final Report (November 18)
+### 4) Write it up: Final Report (UPDATED: November 24)
 Write up your experiment report.  Include your original proposal plus, in under 500 additional words:
 * A description of the experimental procedure as it was performed. 
 * A description of the sampling technique and a short summary of the participant characteristics.  
