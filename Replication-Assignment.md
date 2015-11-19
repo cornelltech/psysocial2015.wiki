@@ -78,7 +78,8 @@ All deadlines are by end of day 24:00.
 * Oct 25th: Submit the plan 
 * Nov 4th (suggested): Deadline to finish implementation/special setup if needed
 * Nov 11th (suggested): Deadline to finish data collection (experiment execution)
-* Nov 18th: submit final report, present.
+* Nov 18th: present
+* Nov 24th, 11:59pm: submit final report
 
 ## Additional information
 
