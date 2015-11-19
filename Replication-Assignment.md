@@ -42,14 +42,14 @@ You could somehow extend, change or improve the paper you are reproducing to sho
 
 
 ### 4) Write it up: Final Report (UPDATED: November 24)
-Write up your experiment report.  Include your original proposal plus, in under 500 additional words:
+Write up your experiment report in Medium-style prose (i.e. as if you are writing a blog post about your work).  Include the material from your original proposal plus, in under 500 additional words:
 * A description of the experimental procedure as it was performed. 
 * A description of the sampling technique and a short summary of the participant characteristics.  
 * Summary statistics that summarize the results of your experiment.
-* One figure that demonstrates the results of your experiment. 
+* One or more figures that demonstrates the outcome of your experiment. 
 * A paragraph summarizing the takeaways 
 
-There does not need to be any theory or literature review in this document. It is just about reproducing the results.
+There does not need to be any new theory or literature review in this document. It is just about reproducing the results. It should, however, refer to the original study and its methods/findings.
 
 Note: A robust statistical data analysis is not required. Descriptive statistics are enough, and don’t worry about p-values and statistical significance. However, you should include graphs (e.g. histograms, scatter plots) and descriptive statistics that indicate whether your experiment produced the hypothesized results or not. 
 
